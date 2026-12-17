@@ -15,8 +15,8 @@ node *makeNode(int x){
     return newNode;
 }
 
-void duyet(node *head){                 //Nếu muốn thay đổi, chỉnh sửa list thì dùng con trỏ cấp 2 **
-    while(head != NULL){                //Còn nếu muốn duyệt, đọc, đếm,... thì dùng con trỏ  cấp 1 ** (không làm thay đổi list)   
+void duyet(node *head){                
+    while(head != NULL){               
         printf("%d ", head->data);
         head = head->next;
     }
